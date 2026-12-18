@@ -1,0 +1,1 @@
+{"roots": ["/work/my-project"], "deny_globs": [".env", ".env.*", "*.pem", "id_rsa*", "credentials.json", "auth.json"], "env_safe_suffixes": [".example", ".sample", ".template"]}
